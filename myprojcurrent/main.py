@@ -144,7 +144,7 @@ def clear_all_task(request : Request,x_api_key:str =Header(None)):
     return {"message":"Cleared all the DATA"}
     """if x_api_key != SCERET_API_KEY:
         raise HTTPException(status_code=403,detail ="ERROR: UnAuthorized Access Denied!")"""
-    
+    print(random.random())   
             
 
 
