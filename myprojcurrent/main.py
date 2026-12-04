@@ -6,7 +6,7 @@ import json
 import os
 import logging
 from fastapi.middleware.cors import CORSMiddleware
-
+import random
 
 logging.basicConfig(
     filename="security.log",
@@ -63,6 +63,7 @@ def get_all_tasks():
     "''''fetching every request/task in server''''"
     return db
 """    
+print(random.randint(1,100))
 @app.get("/tasks/stats")
 def get_stats():
     total =len(db)
